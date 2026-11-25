@@ -5,7 +5,7 @@ description: Dynamic Behavior
 
 compatible: "zmk,behavior-dynamic"
 
-include: two_param.yaml
+include: zero_param.yaml
 
 properties:
   bindings:
